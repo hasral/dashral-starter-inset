@@ -1,7 +1,7 @@
 # dashral-starter-inset
 
 A blank Next.js admin dashboard, ready to build on: the **Inset** template of [Dashral](https://dashral.com), made with
-`npx create-dashral` (Dashral 1.1.1) and left as it came out. One empty page and Settings in the dashboard, the sign-in,
+`npx create-dashral` (Dashral 1.13.0) and left as it came out. One empty page and Settings in the dashboard, the sign-in,
 sign-up and two-factor pages, English, and the UI components from npm
 ([`@dashral/ui`](https://www.npmjs.com/package/@dashral/ui)).
 
@@ -23,7 +23,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 | Command | |
 | --- | --- |
-| `pnpm dev` | `next dev --port 3000` |
+| `pnpm dev` | `next dev` |
 | `pnpm build` | `next build` |
 | `pnpm start` | `next start` |
 | `pnpm typecheck` | `next typegen && tsc --noEmit` |
@@ -49,7 +49,7 @@ The UI components come from [`@dashral/ui`](https://www.npmjs.com/package/@dashr
 ## Updates
 
 `pnpm up @dashral/ui` brings in new components and fixes. To change a component's own code, copy it into the app from
-Dashral's registry (`npx shadcn add https://dashral.com/r/button.json`) and import it from there instead.
+Dashral's registry (`npx shadcn add @dashral/button`) and import it from there instead.
 
 ## Add sign-in
 
