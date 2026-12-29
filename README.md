@@ -1,7 +1,7 @@
 # dashral-starter-inset
 
 A blank Next.js admin dashboard, ready to build on: the **Inset** template of [Dashral](https://dashral.com), made with
-`npx create-dashral` (Dashral 1.13.0) and left as it came out. One empty page and Settings in the dashboard, the sign-in,
+`npx create-dashral` (Dashral 1.14.0) and left as it came out. One empty page and Settings in the dashboard, the sign-in,
 sign-up and two-factor pages, English, and the UI components from npm
 ([`@dashral/ui`](https://www.npmjs.com/package/@dashral/ui)).
 
